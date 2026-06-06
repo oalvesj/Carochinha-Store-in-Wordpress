@@ -18,7 +18,7 @@
         <div class="hero-content">
             <h1>O SEU <span>FUSCA</span> DOS SONHOS</h1>
             <p>Venda, peças originais e manutenção especializada para verdadeiros aficionados pelo Carocha.</p>
-            <a href="#orcamento" class="btn-primary">
+            <a href="#contacto" class="btn-primary">
                 <i class="fas fa-file-invoice-dollar"></i> Faça Seu Orçamento
             </a>
         </div>

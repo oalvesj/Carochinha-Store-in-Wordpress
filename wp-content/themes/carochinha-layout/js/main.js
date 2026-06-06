@@ -750,6 +750,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
 
     // === INICIALIZAR ===
+// === INICIALIZAR ===
+    atualizarContador();
     enviarParaPHP();
 
 });
